@@ -1,0 +1,354 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0b0b0b;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    background:black;
+    border-bottom:2px solid gold;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    position:sticky;
+    top:0;
+
+    z-index:1000;
+}
+
+/* LOGO */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+
+    object-fit:contain;
+
+    border-radius:50%;
+
+    border:2px solid gold;
+
+    background:white;
+
+    padding:5px;
+}
+
+.logo h1{
+    color:gold;
+    font-size:35px;
+}
+
+.logo p{
+    color:#ccc;
+    font-size:14px;
+}
+
+/* MENU */
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:red;
+}
+
+/* HERO */
+
+.hero{
+
+    height:90vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+    url('img/banner.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+.hero-texto h2{
+    color:gold;
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-texto p{
+    color:#ddd;
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn-principal{
+    background:red;
+    color:white;
+
+    padding:15px 35px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.btn-principal:hover{
+    background:gold;
+    color:black;
+}
+
+/* SECCIONES */
+
+.seccion{
+    padding:80px 8%;
+}
+
+.titulo-seccion{
+    text-align:center;
+    color:gold;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+/* CATALOGO */
+
+.catalogo{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+}
+
+/* PRODUCTOS */
+
+.producto{
+    background:#161616;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    border:1px solid #222;
+
+    position:relative;
+
+    transition:0.3s;
+}
+
+.producto:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 0 20px rgba(255,215,0,0.3);
+}
+
+.producto img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.producto h3{
+    padding:15px 15px 5px;
+    font-size:22px;
+}
+
+.precio{
+    color:gold;
+    font-size:25px;
+    font-weight:bold;
+    padding:0 15px;
+}
+
+.tallas{
+    color:#ccc;
+    padding:10px 15px 20px;
+}
+
+/* BOTON */
+
+.btn-whatsapp{
+    display:block;
+
+    margin:0 15px 20px;
+
+    background:red;
+    color:white;
+
+    text-align:center;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.btn-whatsapp:hover{
+    background:gold;
+    color:black;
+}
+
+/* ETIQUETAS */
+
+.etiqueta{
+    position:absolute;
+
+    top:15px;
+    left:15px;
+
+    background:gold;
+    color:black;
+
+    padding:7px 12px;
+
+    border-radius:5px;
+
+    font-size:12px;
+
+    font-weight:bold;
+}
+
+.oferta{
+    background:red;
+    color:white;
+}
+
+/* CONTACTO */
+
+.contacto{
+    background:#111;
+
+    text-align:center;
+
+    padding:80px 20px;
+}
+
+.contacto h2{
+    color:gold;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.contacto p{
+    color:#ccc;
+    margin-bottom:30px;
+}
+
+.btn-contacto{
+    background:red;
+    color:white;
+
+    padding:15px 35px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.btn-contacto:hover{
+    background:gold;
+    color:black;
+}
+
+/* WHATSAPP */
+
+.whatsapp-float{
+
+    position:fixed;
+
+    width:60px;
+    height:60px;
+
+    bottom:20px;
+    right:20px;
+
+    background:#25d366;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:30px;
+
+    text-decoration:none;
+
+    z-index:1000;
+}
+
+/* FOOTER */
+
+footer{
+    background:black;
+
+    text-align:center;
+
+    padding:20px;
+
+    border-top:1px solid #222;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:15px;
+    }
+
+    .hero-texto h2{
+        font-size:38px;
+    }
+
+}
